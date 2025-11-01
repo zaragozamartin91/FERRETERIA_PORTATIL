@@ -1,0 +1,5 @@
+path c:\dbase
+ECHO OFF
+CD \LINEAS
+DBASE DEUDORES
+CD \

@@ -1,0 +1,6 @@
+En esta carpeta se encuentran todos los programas y archivos necesarios para correr 'el programa de la ferreteria' en una computadora con un sistema operativo de 64 bits.
+
+Para hacer uso del programa:
+- Actualizar los archivos de las carpetas DEUDORES, LINEAS y/o MARTIN
+- Hacer doble click en los programas DEUDORES, LINEAS y MENUPRE para iniciar los programas correspondientes
+- Para terminar la sesion, presionar 0 y hacer click sobre la 'ventana del frente' (al cerrar dicha ventana, se cerraran tambien las 'ventanas de nivel inferior abiertas')

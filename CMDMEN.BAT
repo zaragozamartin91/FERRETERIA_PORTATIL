@@ -1,0 +1,7 @@
+path c:\dbase
+ECHO OFF
+CD MARTIN
+DBASE MENUPRE
+CD \
+ECHO ON
+CLS
